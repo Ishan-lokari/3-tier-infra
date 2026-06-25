@@ -1,0 +1,29 @@
+# State files
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfstate.backup
+
+# Terraform dirs
+**/.terraform/
+.terraform.lock.hcl
+
+# Var files
+**/*.tfvars
+**/*.tfvars.json
+!**/example.tfvars
+
+# Plan & crash
+*.tfplan
+*.plan
+crash.log
+crash.*.log
+
+# Override
+override.tf
+*_override.tf
+
+# Credentials
+*.pem
+*.key
+.env
+.env.*
